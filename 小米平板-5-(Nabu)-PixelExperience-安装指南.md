@@ -13,7 +13,7 @@
 # 刷机指南介绍
 注意： 该指南适用于所有第三方 Rom。你可以使用 PixelExperience Recovery 刷入所有第三方 Rom。刷入完毕后，A/B 分区将替换为刷机包内置 Recovery 即 boot.img。
 
-**若你是第一次从MIUI刷到第三方系统：**
+## 若你是第一次从MIUI刷到第三方系统：
 * 重启至 Fastboot（推荐使用[最新版本的 Fastboot 工具](https://developer.android.com/studio/releases/platform-tools)，旧版工具可能不支持 v_A/B 分区）
 * 打开命令提示符并输入：
 ```Shell
@@ -46,7 +46,7 @@ adb reboot
 
 注意：如果还是不能启动，则推荐刷一遍 MIUI，开一次机，重启到 MIUI Recovery 并格式化 Data，然后回到第一步（除了 "fastboot -w"）开始重新刷机。
 
-**若你想换其他第三方 Rom**
+## 若你想换其他第三方 Rom
 * 重启至 Recovery
 * 小米平板 5 的 Recovery 有无法渲染面板 UI 的问题，但是 Recovery 运行是正常的。
 ```Shell
