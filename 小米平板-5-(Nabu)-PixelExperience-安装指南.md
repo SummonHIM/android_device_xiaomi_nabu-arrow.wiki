@@ -14,7 +14,7 @@
 注意： 该指南适用于所有第三方 Rom。你可以使用 PixelExperience Recovery 刷入所有第三方 Rom。刷入完毕后，A/B 分区将替换为刷机包内置 Recovery 即 boot.img。
 
 ## 若你是第一次从MIUI刷到第三方系统：
-* 重启至 Fastboot（推荐使用[最新版本的 Fastboot 工具](https://developer.android.com/studio/releases/platform-tools)，旧版工具可能不支持 v_A/B 分区）
+* 重启至 Fastboot（推荐使用[最新版本的 Fastboot 工具](https://developer.android.com/studio/releases/platform-tools)，大陆用户可使用[谷歌大陆镜像站](https://developer.android.google.cn/studio/releases/platform-tools)下载，旧版工具可能不支持 v_A/B 分区）
 * 打开命令提示符并输入：
 ```Shell
 fastboot -w
